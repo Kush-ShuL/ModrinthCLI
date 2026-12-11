@@ -10,7 +10,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## API 依据
 
-所有端点、参数、请求体以官方 OpenAPI 为准：https://docs.modrinth.com/openapi.yaml（v2.7.0）。文档里没有的端点（收藏夹、组织、`thread read`、`report --all` 等）故意不做成子命令，需要时用 `modrinth api` 直接调用。新增或修改命令前先对照该文件。
+所有端点、参数、请求体以官方 OpenAPI 为准：[openapi.yaml](https://docs.modrinth.com/openapi.yaml)（v2.7.0）。文档里没有的端点（收藏夹、组织、`thread read`、`report --all` 等）故意不做成子命令，需要时用 `modrinth api` 直接调用。新增或修改命令前先对照该文件。
 
 ## 架构
 
